@@ -14,7 +14,7 @@ const CentralForceSimulation: React.FC<CentralForceSimulationProps> = ({
   initialRadius = 3,
   initialRadialVelocity = 0.3,
   // initialAngularVelocity = 1,
-  forceExponent = -2
+  forceExponent = 5
 }) => {
   const mountRef = useRef<HTMLDivElement>(null);
 
